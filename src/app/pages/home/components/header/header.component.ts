@@ -35,40 +35,38 @@ import { User } from 'src/app/models/user.interface';
             >Hey! I'm</span
           >
           <h1 class="text-5xl font-semibold md:text-6xl">
-            {{ (user | async)?.name }}
+            Tonima Akter
           </h1>
         </div>
         <h2 class="text-lg text-cyan-500 md:text-xl">
-          {{ (user | async)?.label }}
+          Fashion Designer & Design Enthusiast
         </h2>
         <p class="text-sm font-semibold text-neutral-400 md:text-base">
-          Web Developer & Design Enthusiast | Creating Elegant and Functional
-          Online Spaces | Transforming Ideas into Interactive Experiences |
-          Crafting Code with Creativity and Minimalism.
+          Innovative Fashion Designer with 3D visualization expertise and a proven track record of delivering high-quality garment construction for world-class global buyers.
         </p>
       </div>
       <div class="flex gap-3">
         <app-link-button
-          href="https://www.linkedin.com/in/urielspiridione/"
+          href="https://www.linkedin.com/in/tonima-akter/"
           title="Linkedin page"
         >
           <app-linkedin-icon class="h-5" />
         </app-link-button>
+
+        <app-link-button 
+          href="assets/Tonima - Resume.pdf" 
+          target="_blank"
+          title="Curriculum Vitae">
+          <app-file-icon class="h-5 w-5" />
+        </app-link-button>
+
         <app-link-button
-          href="https://x.com/UrielSpiridione/"
+          href="https://www.linkedin.com/in/tonima-akter/"
           title="X/Twitter page"
         >
           <app-x-icon class="h-5" />
         </app-link-button>
-        <app-link-button
-          href="https://github.com/USpiri/"
-          title="Github profile"
-        >
-          <app-github-icon class="h-5" />
-        </app-link-button>
-        <app-link-button href="https://cv.uspiri.com/" title="Curriculim Vitae">
-          <app-file-icon class="h-5 w-5" />
-        </app-link-button>
+
       </div>
     </section>
   `,
