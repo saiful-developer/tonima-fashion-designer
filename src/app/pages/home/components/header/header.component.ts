@@ -1,11 +1,9 @@
 import { AsyncPipe } from '@angular/common';
 import { Component, OnInit, inject } from '@angular/core';
 import { FileIconComponent } from '@shared/components/file-icon/file-icon.component';
-import { GithubIconComponent } from '@shared/components/github-icon/github-icon.component';
 import { LinkButtonComponent } from '@shared/components/link-button/link-button.component';
 import { LinkedinIconComponent } from '@shared/components/linkedin-icon/linkedin-icon.component';
 import { XIconComponent } from '@shared/components/x-icon/x-icon.component';
-import { MainService } from '@shared/services/main.service';
 import { Observable } from 'rxjs';
 import { User } from 'src/app/models/user.interface';
 
@@ -15,10 +13,8 @@ import { User } from 'src/app/models/user.interface';
   imports: [
     XIconComponent,
     LinkedinIconComponent,
-    GithubIconComponent,
     LinkButtonComponent,
     FileIconComponent,
-    AsyncPipe,
   ],
   template: `
     <section class="flex flex-col justify-between gap-5">
@@ -71,11 +67,6 @@ import { User } from 'src/app/models/user.interface';
     </section>
   `,
 })
-export class HeaderComponent implements OnInit {
-  private mainService = inject(MainService);
-  user!: Observable<User>;
+export class HeaderComponent {
 
-  ngOnInit() {
-    this.user = this.mainService.getUser();
-  }
 }

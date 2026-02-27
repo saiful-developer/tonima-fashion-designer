@@ -1,8 +1,7 @@
 import { Component, OnInit, inject } from '@angular/core';
-import { Experience } from 'src/app/models/experience.interface';
 import { ExperienceCardComponent } from '../experience-card/experience-card.component';
+import { Experience } from '../../../../models/experience.interface';
 import { TitleComponent } from '@shared/components/title/title.component';
-import { MainService } from '@shared/services/main.service';
 import { LinkButtonComponent } from '@shared/components/link-button/link-button.component';
 
 @Component({
@@ -20,7 +19,7 @@ import { LinkButtonComponent } from '@shared/components/link-button/link-button.
         }
       </ul>
       <app-link-button
-        href="https://cv.uspiri.com"
+        href="https://www.linkedin.com/in/tonima-akter/"
         btnStyle="base"
         class="mt-8 flex underline"
         >Read more...</app-link-button
@@ -28,12 +27,41 @@ import { LinkButtonComponent } from '@shared/components/link-button/link-button.
     </section>
   `,
 })
-export class ExperienceComponent implements OnInit {
-  private mainService = inject(MainService);
-  experiences: Experience[] = [];
-  ngOnInit() {
-    this.mainService
-      .getExperience()
-      .subscribe((data) => (this.experiences = data));
-  }
+export class ExperienceComponent {
+
+  experiences: Experience[] = [
+
+    {
+      company: 'Nafisa Int’l Trading (BD) Ltd.',
+      location: 'Plot # 08 , Road # 1/A, Gulshan-1, Dhaka, Gulshan 1212, BD',
+      description: 'Fashion Designer at Nafisa Int’l Trading (BD) Ltd.',
+      position: 'Fashion Designer',
+      url: 'https://www.linkedin.com/company/nafisabd/',
+      startDate: 'Jan 2025',
+      endDate: 'Present',
+      remote: false,
+      highlights: [
+        'Fashion Designer at Nafisa Int’l Trading (BD) Ltd.',
+        'Fashion Designer at Nafisa Int’l Trading (BD) Ltd.',
+        'Fashion Designer at Nafisa Int’l Trading (BD) Ltd.',
+      ],
+    },
+    {
+      company: 'ECO Sourcing Limited',
+      location: '14th Floor, Tower of Aakash, Plot 54, Road, 132 Gulshan Ave, Dhaka 1212',
+      description: 'Fashion Designer at ECO Sourcing Limited',
+      position: 'Trainee Fashion Designer',
+      url: 'https://www.linkedin.com/company/ecosourcingltd/',
+      startDate: 'Aug 2024',
+      endDate: 'Jan 2025',
+      remote: false,
+      highlights: [
+        'Fashion Designer at ECO Sourcing Limited',
+        'Fashion Designer at ECO Sourcing Limited',
+        'Fashion Designer at ECO Sourcing Limited'
+      ],
+    },
+
+  ];
+
 }

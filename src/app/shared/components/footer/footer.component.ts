@@ -1,6 +1,5 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { GithubIconComponent } from '../github-icon/github-icon.component';
 import { XIconComponent } from '../x-icon/x-icon.component';
 import { LinkedinIconComponent } from '../linkedin-icon/linkedin-icon.component';
 import { FileIconComponent } from '../file-icon/file-icon.component';
@@ -10,8 +9,7 @@ import { FileIconComponent } from '../file-icon/file-icon.component';
   standalone: true,
   imports: [
     RouterLink,
-    GithubIconComponent,
-    XIconComponent,
+    XIconComponent, 
     LinkedinIconComponent,
     FileIconComponent,
   ],
@@ -22,48 +20,14 @@ import { FileIconComponent } from '../file-icon/file-icon.component';
       <div class="flex flex-col items-center gap-4 md:flex-row">
         <section class="flex items-center gap-3">
           <div class="avatar"></div>
-          <a routerLink="/" class="text-lg font-semibold"
-            >Uriel Spiridione | Uspiri</a
+          <a href="https://www.linkedin.com/in/saiful-developer/" target="_blank" class="text-lg font-semibold"
+            >Developed by Saiful</a
           >
-        </section>
-        <section class="media flex items-center gap-4">
-          <a
-            href="https://github.com/USpiri/"
-            target="_blank"
-            title="Github Page"
-            rel="noopener noreferrer"
-          >
-            <app-github-icon class="h-4" />
-          </a>
-          <a
-            href="https://www.linkedin.com/in/urielspiridione/"
-            target="_blank"
-            title="Linkedin"
-            rel="noopener noreferrer"
-          >
-            <app-linkedin-icon class="h-4" />
-          </a>
-          <a
-            href="https://twitter.com/UrielSpiridione"
-            target="_blank"
-            title="X Twitter"
-            rel="noopener noreferrer"
-          >
-            <app-x-icon class="h-4" />
-          </a>
-          <a
-            href="https://cv.uspiri.com"
-            target="_blank"
-            title="Uriel Spiridione Curriculum"
-            rel="noopener noreferrer"
-          >
-            <app-file-icon class="h-4" />
-          </a>
         </section>
       </div>
       <p class="text-center text-sm">
         &copy; {{ year }}
-        <span class="font-semibold"> Uriel Spiridione</span>
+        <span class="font-semibold"> Tonima</span>
       </p>
     </footer>
   `,

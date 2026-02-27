@@ -1,6 +1,5 @@
-import { Component, OnInit, inject } from '@angular/core';
+import { Component } from '@angular/core';
 import { TitleComponent } from '@shared/components/title/title.component';
-import { MainService } from '@shared/services/main.service';
 
 @Component({
   selector: 'app-skills',
@@ -21,11 +20,28 @@ import { MainService } from '@shared/services/main.service';
     </section>
   `,
 })
-export class SkillsComponent implements OnInit {
-  private mainService = inject(MainService);
-  skills: string[] = [];
+export class SkillsComponent {
+  skills: string[] = [
+    "Pattern Making",
+    "Draping",
+    "Sewing",
+    "Fashion Illustration",
+    "Adobe Illustrator",
+    "Adobe Photoshop",
+    "3D Fashion Design (CLO3D)",
+    "Technical Flats",
+    "Textile Knowledge",
+    "Color Theory",
+    "Fashion History",
+    "Garment Construction",
+    "Tailoring",
+    "Fashion Styling",
+    "Trend Forecasting",
+    "Mood Board Creation",
+    "Collection Development",
+    "Fashion CAD",
+    "Digital Fashion",
+    "Sustainable Fashion"
+  ];
 
-  ngOnInit() {
-    this.mainService.getSkills().subscribe((data) => (this.skills = data));
-  }
 }
